@@ -1,0 +1,20 @@
+USDCraft skill
+
+This skill adapts operating guidance from NVlabs/USDCraft:
+https://github.com/NVlabs/USDCraft
+Reviewed revision: 8522224eb333df7752bd7b8fe291720e3e54e467 (USDCraft v2).
+
+Upstream attribution:
+USDCraft
+Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+Licensed under the Apache License, Version 2.0.
+
+The adaptation reorganizes workflow documentation into an agent skill, adds
+Codex interface metadata, and describes integration boundaries with the
+self-improving physical-AI sample. It is not an NVIDIA-maintained skill.
+
+No USDCraft implementation, SDK, third-party code, fonts, images, model weights,
+generated records, or runtime dependencies are bundled. Consult the upstream
+NOTICE and THIRD_PARTY_NOTICES.md when installing or redistributing USDCraft
+itself. This directory's workflow documents and metadata are distributed under
+the accompanying Apache-2.0 LICENSE.
