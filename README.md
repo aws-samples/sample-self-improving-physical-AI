@@ -45,6 +45,24 @@ bash scripts/leisaac/run_streaming.sh
 
 See [scripts/leisaac/README.md](scripts/leisaac/README.md) for full details.
 
+## USDCraft Asset Generation Skill
+
+The installable [`usdcraft` skill](skill/usdcraft/SKILL.md) uses
+[NVlabs/USDCraft](https://github.com/NVlabs/USDCraft) to generate objects from text
+or an image, reconstruct a mesh with a reference photo, and inspect URDF/USD/USDZ
+exports for simulation.
+
+Install the `skill/usdcraft` folder with your agent's skill installer. In Codex,
+ask: **"Use $usdcraft to generate the simulation asset I describe."** The skill
+includes setup, Codex/API workflows, batch validation, physics evaluation, and
+dependency-preserving USD handoff instructions.
+
+USDCraft runs in its own checkout and Python 3.12 environment. Its v2 physics
+tests require a separate NVIDIA environment with Isaac Sim 6.2.0 and Isaac Lab
+44.0.1; compatibility with this sample's Isaac Sim 6.0 demo must be checked.
+The skill generates simulation assets and does not command the physical arm.
+See the [setup reference](skill/usdcraft/references/setup.md) for prerequisites.
+
 ## Demo: IoT Robot Control (Physical)
 
 Control real robots via natural language through a browser chat UI:
@@ -95,7 +113,8 @@ uvicorn app:app --reload --port 8000
 │   ├── LEISAAC_API.md         # Isaac Sim 6.0 API reference
 │   ├── SIM2REAL_MCP.md        # MCP memory skill
 │   ├── TELEKINESIS.md         # Telekinesis skill
-│   └── IOT_CONTROL.md         # IoT robot control skill
+│   ├── IOT_CONTROL.md         # IoT robot control skill
+│   └── usdcraft/             # Installable USDCraft asset-generation skill
 ├── docs/
 │   ├── architecture.md
 │   ├── iot-architecture.md    # IoT connectivity design
@@ -301,5 +320,9 @@ aws cloudformation create-stack \
 ## License
 
 This project is licensed under the [MIT-0 (MIT No Attribution)](LICENSE) license.
+
+The adapted USDCraft skill documentation in [`skill/usdcraft`](skill/usdcraft/)
+is distributed under its accompanying [Apache 2.0 license](skill/usdcraft/LICENSE)
+with upstream attribution in [NOTICE](skill/usdcraft/NOTICE).
 
 Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.

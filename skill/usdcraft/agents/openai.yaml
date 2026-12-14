@@ -1,0 +1,4 @@
+interface:
+  display_name: "USDCraft"
+  short_description: "Generate, reconstruct, and inspect simulation assets"
+  default_prompt: "Use $usdcraft to create or reconstruct the simulation asset I describe and report its verified exports."
